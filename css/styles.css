@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: lightblue;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin-bottom: 16px;
+}
+
+.app {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+nav {
+  height: 50px;
+  background-color: rgb(28, 108, 134);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+.home-page {
+  text-align: center;
+}
+.home-page h1 {
+  font-size: 2.5rem;
+  color: #333;
+}
+.home-page p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.about-page {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  color: #222;
+}
+.about-page h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+.about-page p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+.about-page .about-section {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.products-page .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.products-page .product-item {
+  border: 1px solid #ddd;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.flower-of-the-day-page {
+  text-align: center;
+}
+.flower-of-the-day-page h2 {
+  color: #e67e22;
+}
+
+.contact-page .contact-info {
+  background-color: #ecf0f1;
+  padding: 20px;
+  border-radius: 8px;
+}
